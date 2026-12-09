@@ -9,14 +9,6 @@
 
 ---
 
-### `$ whoami`
-
-# Rafaela Leite
-
-`CCO @ SPTech` | Backend • Dados • Financeiro
-
-**Stack:** Java | Python | SQL | Git | GitHub
-
 ### `$ cat sobre.txt`
 
 ```toml
