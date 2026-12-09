@@ -18,13 +18,13 @@ foco       = ["Backend", "Dados", "Financeiro"]
 interesses = "Programação back-end, análise de dados e tecnologia"
 ```
 
-### `$ ls stack/`
+### `\$ ls stack/`
 
 <p align="center">
   <img src="https://skillicons.dev" alt="stack" />
 </p>
 
-### `$ snake --eat contributions`
+### `\$ snake --eat contributions`
 
 <p align="center">
   <picture>
@@ -34,7 +34,7 @@ interesses = "Programação back-end, análise de dados e tecnologia"
   </picture>
 </p>
 
-### `$ ./contato.sh`
+### `\$ ./contato.sh`
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rafaela-leite-729249238/"><img src="https://shields.io" alt="LinkedIn" /></a>
